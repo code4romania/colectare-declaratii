@@ -19,7 +19,7 @@
     },
     "require-dev": {
         "barryvdh/laravel-debugbar": "^4.0",
-        "barryvdh/laravel-ide-helper": "^3.5",
+        "barryvdh/laravel-ide-helper": "^3.8",
         "fakerphp/faker": "^1.23",
         "friendsofphp/php-cs-fixer": "^3.75",
         "laravel/pail": "^1.2",
